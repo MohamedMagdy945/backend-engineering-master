@@ -36,6 +36,7 @@ BACKEND ENGINEERING ROADMAP
 │   └── Load Balancing
 │
 ├── 5. Web & HTTP
+│   ├── How the Web Works
 │   ├── HTTP Protocols (HTTP/1.1, HTTP/2, HTTP/3)
 │   ├── HTTP Methods & Idempotency
 │   ├── Status Codes & Semantics
@@ -43,11 +44,21 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Cookies & Session Management
 │   ├── CORS & Security Headers
 │   ├── HTTPS & Transport Security
-│   ├── RESTful API Principles
-│   ├── WebSockets & Server-Sent Events (SSE)
-│   └── API Design & Versioning
+│   └── WebSockets & Server-Sent Events (SSE)
 │
-├── 6. Databases & Data Modeling
+├── 6. API Design
+│   ├── API Styles (REST, GraphQL, gRPC)
+│   ├── RESTful API Principles
+│   ├── Resource Modeling & URL Design
+│   ├── Request & Response Design
+│   ├── Error Handling & Problem Details (RFC 9457)
+│   ├── Pagination, Filtering & Sorting
+│   ├── API Versioning
+│   ├── Idempotency Keys & Safe Retries
+│   ├── API Contracts & OpenAPI Specification
+│   └── API Evolution & Backward Compatibility
+│
+├── 7. Databases & Data Modeling
 │   ├── Relational Databases (PostgreSQL / SQL Server)
 │   ├── Advanced SQL & Joins
 │   ├── Database Design & Normalization
@@ -59,7 +70,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Replication & High Availability
 │   └── NoSQL Fundamentals (Document, Key-Value)
 │
-├── 7. Backend Development (.NET / ASP.NET Core)
+├── 8. Backend Development (.NET / ASP.NET Core)
 │   ├── C# & .NET Runtime
 │   ├── ASP.NET Core Web APIs
 │   ├── Request Lifecycle & Routing
@@ -72,12 +83,12 @@ BACKEND ENGINEERING ROADMAP
 │   ├── File Handling & Streaming
 │   └── Background Services & Hosted Services
 │
-├── 8. Software Engineering Principles
+├── 9. Software Engineering Principles
 │   ├── Clean Code
 │   ├── Code Smells
 │   └── Refactoring
 │
-├── 9. Software Architecture
+├── 10. Software Architecture
 │   ├── Architectural Styles & Boundaries
 │   ├── Layered Architecture
 │   ├── Clean Architecture
@@ -89,7 +100,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Domain Modeling & DDD Fundamentals
 │   └── Architectural Decision Making & Trade-Offs (ADRs)
 │
-├── 10. Application Design Patterns
+├── 11. Application Design Patterns
 │   ├── CQRS
 │   ├── Mediator Pattern
 │   ├── Pipeline Behaviors
@@ -104,7 +115,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Cross-Cutting Concerns
 │   └── Background Job Processing
 │
-├── 11. Project Setup & Foundation
+├── 12. Project Setup & Foundation
 │   ├── Solution & Project Structure
 │   ├── Project References & Dependency Direction
 │   ├── Package Management & NuGet
@@ -121,7 +132,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Environment Variables & Secrets
 │   └── Initial Application Pipeline & Bootstrap
 │
-├── 12. Testing & Quality Assurance
+├── 13. Testing & Quality Assurance
 │   ├── Unit Testing (xUnit, NUnit)
 │   ├── Integration Testing & WebApplicationFactory
 │   ├── Functional & End-to-End API Testing
@@ -131,7 +142,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Contract Testing (Pact)
 │   └── Test-Driven Development (TDD)
 │
-├── 13. Software Documentation
+├── 14. Software Documentation
 │   ├── README Writing
 │   ├── Setup & Configuration Documentation
 │   ├── API Documentation (OpenAPI / Swagger)
@@ -140,7 +151,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Architecture Decision Records (ADRs)
 │   └── Deployment Documentation & Runbooks
 │
-├── 14. Caching & State Management
+├── 15. Caching & State Management
 │   ├── In-Memory Cache
 │   ├── Distributed Cache
 │   ├── Redis Fundamentals & Data Structures
@@ -148,7 +159,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Cache Invalidation & TTL Strategies
 │   └── Cache Stampede Protection
 │
-├── 15. Asynchronous Systems & Messaging
+├── 16. Asynchronous Systems & Messaging
 │   ├── Async / Await & Asynchronous Programming
 │   ├── Concurrency, Thread Safety & Task Parallel Library
 │   ├── Message Queues & Message Brokers
@@ -158,7 +169,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Competing Consumers Pattern
 │   └── Eventual Consistency & Compensation
 │
-├── 16. Distributed Systems & Resilience
+├── 17. Distributed Systems & Resilience
 │   ├── Distributed Systems Fundamentals & Fallacies
 │   ├── Inter-Service Communication (gRPC vs REST vs Messaging)
 │   ├── Consistency Models & CAP / PACELC Theorems
@@ -169,7 +180,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Distributed Transactions & Sagas
 │   └── Distributed Tracing & Correlation IDs
 │
-├── 17. Security & Identity
+├── 18. Security & Identity
 │   ├── Authentication Mechanisms
 │   ├── Authorization (RBAC / PBAC)
 │   ├── JWT & Refresh Tokens
@@ -180,7 +191,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── TLS / HTTPS & Certificate Management
 │   └── API Security & Data Protection
 │
-├── 18. Observability & Monitoring
+├── 19. Observability & Monitoring
 │   ├── Logging Fundamentals & Log Levels
 │   ├── Structured Logging
 │   ├── Logging Frameworks (ILogger, Serilog)
@@ -193,7 +204,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Health Checks
 │   └── Alerting & Incident Notification
 │
-├── 19. Performance Engineering
+├── 20. Performance Engineering
 │   ├── Profiling & Benchmarking
 │   ├── Memory Allocation & Garbage Collection
 │   ├── CPU Optimization & Async Bottlenecks
@@ -202,7 +213,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Load & Stress Testing
 │   └── Scalability Bottlenecks Analysis
 │
-├── 20. Linux & Infrastructure
+├── 21. Linux & Infrastructure
 │   ├── Linux Fundamentals & Command Line
 │   ├── Systemd Processes & Service Management
 │   ├── Networking Diagnostics
@@ -210,7 +221,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Nginx Configuration & Reverse Proxying
 │   └── SSL/TLS Termination
 │
-├── 21. Containers & Deployment
+├── 22. Containers & Deployment
 │   ├── Docker Fundamentals & Multi-Stage Dockerfiles
 │   ├── Container Networking & Port Mapping
 │   ├── Volumes & Persistent Storage
@@ -220,7 +231,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── Logging Configuration & Container Log Output
 │   └── Deployment Strategies
 │
-├── 22. System Design
+├── 23. System Design
 │   ├── Scalability & High Availability Architecture
 │   ├── Load Balancing Strategies & Algorithms
 │   ├── Database Scaling
@@ -229,7 +240,7 @@ BACKEND ENGINEERING ROADMAP
 │   ├── API Gateways & Reverse Proxies
 │   └── Designing Real-World Systems
 │
-└── 23. Production Engineering & Reliability
+└── 24. Production Engineering & Reliability
     ├── Production Troubleshooting
     ├── Incident Debugging & Postmortems
     ├── Failure Handling & Graceful Degradation
