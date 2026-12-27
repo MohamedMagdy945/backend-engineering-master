@@ -181,14 +181,16 @@ BACKEND ENGINEERING ROADMAP
 │   └── Distributed Tracing & Correlation IDs
 │
 ├── 18. Security & Identity
+│   ├── Cryptography: Encryption vs Hashing vs Salting
+│   ├── TLS / HTTPS & Certificate Management
+│   ├── Secrets Management
 │   ├── Authentication Mechanisms
 │   ├── Authorization (RBAC / PBAC)
 │   ├── JWT & Refresh Tokens
 │   ├── OAuth 2.0 & OpenID Connect
+│   ├── Security Concepts & Common Attacks (SQLi, XSS, CSRF, SSRF, IDOR)
 │   ├── OWASP Top 10 Backend Vulnerabilities
-│   ├── Secrets Management
-│   ├── Cryptography: Encryption vs Hashing vs Salting
-│   ├── TLS / HTTPS & Certificate Management
+│   ├── Rate Limiting, Throttling & HTTP Security Headers
 │   └── API Security & Data Protection
 │
 ├── 19. Observability & Monitoring
