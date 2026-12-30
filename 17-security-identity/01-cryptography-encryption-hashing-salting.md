@@ -179,14 +179,3 @@ byte[] key = RandomNumberGenerator.GetBytes(32); // 256-bit key
 | Comparing hashes/tokens with `==` | Use `CryptographicOperations.FixedTimeEquals` |
 | Rolling your own crypto or using `System.Random` | Use proven libraries and `RandomNumberGenerator` |
 | Hardcoding encryption keys in code or Git | Store keys in a secrets manager / KMS |
-
----
-
-## 9. Summary
-
-- **Encoding** (Base64) is for formatting, **not** security.
-- **Hashing** is one-way: use fast hashes (SHA-256) for integrity, and **slow salted hashes** (Argon2id / bcrypt / PBKDF2) for passwords.
-- **Salting** adds unique random bytes per user so identical passwords produce different hashes and rainbow tables fail.
-- **Encryption** is two-way with keys: **symmetric** (AES-256-GCM) for fast bulk data, **asymmetric** (RSA/ECC) for key exchange and signatures — real systems like TLS combine both.
-- **HMAC & digital signatures** prove integrity and authenticity without necessarily hiding the payload.
-- Never roll your own crypto, always use `RandomNumberGenerator`, and compare secrets in constant time.
